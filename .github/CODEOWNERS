@@ -3,4 +3,4 @@
 /sigs/avionics-cyber/    @Thrust-Autonomy-Recovery-Systems-TARS/avionics-cyber @shreyk280207
 /sigs/ai-autonomy/       @Thrust-Autonomy-Recovery-Systems-TARS/ai-autonomy @shreyk280207
 /simx/                   @shreyk280207
-/flight-software/        @Thrust-Autonomy-Recovery-Systems-TARS/ai-autonomy @Thrust-Autonomy-Recovery-Systems-TARS/avionics-cyber @shreyk280207
+@Thrust-Autonomy-Recovery-Systems-TARS/ai-autonomy @Thrust-Autonomy-Recovery-Systems-TARS/avionics-cyber @shreyk280207
