@@ -1,0 +1,6 @@
+/sigs/design-dynamics/   @Thurst-Autonomy-Recovery-Systems-TARS/design-dynamics @Thurst-Autonomy-Recovery-Systems-TARS/simx
+/sigs/propulsion/        @Thurst-Autonomy-Recovery-Systems-TARS/propulsion @Thurst-Autonomy-Recovery-Systems-TARS/simx
+/sigs/avionics-cyber/    @Thurst-Autonomy-Recovery-Systems-TARS/avionics-cyber @Thurst-Autonomy-Recovery-Systems-TARS/simx
+/sigs/ai-autonomy/       @Thurst-Autonomy-Recovery-Systems-TARS/ai-autonomy @Thurst-Autonomy-Recovery-Systems-TARS/simx
+/simx/                   @Thurst-Autonomy-Recovery-Systems-TARS/simx
+/flight-software/        @Thurst-Autonomy-Recovery-Systems-TARS/ai-autonomy @Thurst-Autonomy-Recovery-Systems-TARS/avionics-cyber @Thurst-Autonomy-Recovery-Systems-TARS/simx
